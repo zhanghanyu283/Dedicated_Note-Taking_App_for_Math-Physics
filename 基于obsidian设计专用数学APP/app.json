@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "数学笔记大师",
+    "slug": "math-notes-master",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mathnotes.master"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.mathnotes.master"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允许数学笔记大师访问您的相机以识别手写公式。"
+        }
+      ],
+      [
+        "expo-file-system",
+        {
+          "permissions": "allow"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许数学笔记大师访问您的相册以导入公式图片。"
+        }
+      ]
+    ]
+  }
+}
